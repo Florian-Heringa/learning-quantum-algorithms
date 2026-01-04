@@ -1,0 +1,16 @@
+# Quantum Computing Basics and Algorithms
+
+This repository holds a set of jupyter notebooks detailing the basics of Qantm computation and Quantum Information. An explanation of qiskit and how to build basic circits is found in [1-exploration](1-exploration.ipynb).
+
+
+
+### TODO
+
+- Finish introduction
+- More context with superdense coding
+- Make appendices
+    - A-oracles
+    - B-QFT
+    - C-phase-estimation
+- Think of more appendices
+- Write articles on algorithms
