@@ -6,11 +6,12 @@ This repository holds a set of jupyter notebooks detailing the basics of Qantm c
 
 ### TODO
 
-- Finish introduction
-- More context with superdense coding
+- Finish Shor
+- Improve explanation of grover
 - Make appendices
-    - A-oracles
-    - B-QFT
-    - C-phase-estimation
+    - A-teleportation-superdense coding duality
+    - B-oracles
+    - C-QFT
+    - D-phase-estimation
 - Think of more appendices
 - Write articles on algorithms
