@@ -10,7 +10,9 @@ The repository contains the following basic algorithms and quantum building bloc
 - Grover
 - Shor (TODO)
 
-The notebooks in this repository are a work in progress and I will keep adding to them as my understanding grows. The goal is to have explanations for common quantum algorithms and components with additional context (if relevant).
+The notebooks in this repository are a work in progress and I will keep adding to them as my understanding grows. The goal is to have explanations for common quantum algorithms and components with additional context (if relevant). The goal here is not to be mathematically rigorous, but to build intuition.
+
+As I write these notebooks I am also still learning and the intuition behind quantum principles can be very slippery. It is *extremely* likely that there are mistakes, oversimplifications and mischaracterizations in these notebooks. I'd love to get feedback on what can be improved.
 
 ### TODO
 
